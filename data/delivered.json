@@ -1,69 +1,6 @@
 {
   "articles": [
     {
-      "url_norm": "https://news.google.com/rss/articles/cbmizkfvx3lxte5aujbqetjxrm1jnwnrmm1lrfvmb1q1ntrnvf9sstlbd3l2q3rwxzjlalnoqloxzeeyelrddlzva1lfmgfaaklfqwprtwl4rwzrwknmt05zwgjiz3bym2rwltf2y2xzqq?oc=5",
-      "title_norm": "育児用調製粉乳・ベビーフード特集：乳児用液体ミルク＝成長一服感もニーズ根強く",
-      "group_id": "74f0ac6ab2",
-      "cluster_key": "育児用調製粉乳・ベビーフード特集：乳児用液体ミルク＝成長一服感もニーズ根強く",
-      "first_seen": "2026-10-31",
-      "last_delivered": "2026-10-31",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmizkfvx3lxte5swtvmunytczhuwwvhuejqodltq1jvald3dfnoynvkqupjdfrkvu41akfhmmhkdnhpzgkwdxb2b0jnbg5dmurvaun0as1yoddnewzmbkdtzdvzqjbncu5xvja2wtlouq?oc=5",
-      "title_norm": "育児用調製粉乳・ベビーフード特集：ベビーフード＝プレーヤー増え消費二極化",
-      "group_id": "174a26b476",
-      "cluster_key": "育児用調製粉乳・ベビーフード特集：ベビーフード＝プレーヤー増え消費二極化",
-      "first_seen": "2026-10-31",
-      "last_delivered": "2026-10-31",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte90tzkwawppwmdkmuzcqmvxowlga1j3bmvzn29pagzjatctaxjbqjrmcnvdv1nxb1hnyuv5dxnfyjjvoevordnumerszvvdoevwanpizkhtamc5nkzkwkdiclvkuxzuwkjpz1e?oc=5",
-      "title_norm": "人気の3wayベビーチェアスワリスに待望の新色ダスティピンクが登場初回500個限定で販売",
-      "group_id": "8e1df3812e",
-      "cluster_key": "人気の3wayベビーチェアスワリスに待望の新色ダスティピンクが登場初回500個限定で販売",
-      "first_seen": "2026-10-31",
-      "last_delivered": "2026-10-31",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiw0fvx3lxte5stfjsdmk4z1pxcexarezqq0rodtj4x01zddhitlnss2lrrej3u3ven2zsel9uz1jtbm15czftafzzblq1uda1dndinejpakvowmg5uktka0t3rwm?oc=5",
-      "title_norm": "警察庁チャイルドシート着用義務｢低身長｣含め拡大検討へ",
-      "group_id": "12d1344ace",
-      "cluster_key": "警察庁チャイルドシート着用義務｢低身長｣含め拡大検討へ",
-      "first_seen": "2026-10-31",
-      "last_delivered": "2026-10-31",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte9rcm55oujvsddjndvvve1tm1budgyxqnn5mhjcwg42zk45rmdvtlrvvujaywz1swr5wmjjunv5au9sbvnsv0c5qkltdkf3age0zhfvqjdhmtnzohlda0lzqtnvqjj4rw4wdgc?oc=5",
-      "title_norm": "シリーズ累計100,000個販売無添加バスボールシリーズにロングセラー絵本キャラクターノンタンが新登場～10月30日より全国のアカチャンホンポで販売～|株式会社赤ちゃん本舗のプレスリリース",
-      "group_id": "e03bd28b36",
-      "cluster_key": "シリーズ累計100,000個販売無添加バスボールシリーズにロングセラー絵本キャラクターノンタンが新登場～10月30日より全国のアカチャンホンポで販売～|株式会社赤ちゃん本舗のプレスリリース",
-      "first_seen": "2026-10-31",
-      "last_delivered": "2026-10-31",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte9mn1zvnktsefbcrkrps1c1mup4v04xow56sxryaehwz0k0ce0tmtdhbmo1zhbcdw92uxcxuuvesml0nlk4x1pka05xdk43bkrpzunuqjvhzffasdvfrzrhsjfrrlzjchpvn0e?oc=5",
-      "title_norm": "アカチャンホンポでスヌーピーフェア開催出産準備や秋のおでかけにぴったりなかわいいアイテム大集合",
-      "group_id": "6b4ca3c41e",
-      "cluster_key": "アカチャンホンポでスヌーピーフェア開催出産準備や秋のおでかけにぴったりなかわいいアイテム大集合",
-      "first_seen": "2026-10-31",
-      "last_delivered": "2026-10-31",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmickfvx3lxte1tvfqtdjd1cdl1sxnas1byele5v2nonvzsbjfwtudzc3vlmktkoffxbzcxnl9ymuvisjcxtmzftgnkuxdwb1vtzffauwpjr1rntxlwrldzodzhrevivxrkmvg3eej0aexlczu1evninzu1qq?oc=5",
-      "title_norm": "抱っこ紐・ベビー服・スタイがお得にコニー感謝祭11月5日お昼12時からスタート",
-      "group_id": "207583f204",
-      "cluster_key": "抱っこ紐・ベビー服・スタイがお得にコニー感謝祭11月5日お昼12時からスタート",
-      "first_seen": "2026-10-31",
-      "last_delivered": "2026-10-31",
-      "delivered_count": 1
-    },
-    {
       "url_norm": "https://news.google.com/rss/articles/cbmizkfvx3lxtfb3owdmemzyew9dadjxqvjzd1robedwu3fomwzyd1izmhpume5irmdmdjutoxlhr3zyb0l0mkjuzlzfmhbxnzutnnnzbfpzufzbythknf9zzex1dtu0yk5fnknvv0nhdw?oc=5",
       "title_norm": "360度回転式チャイルドシートおすすめ5選コンビthes/アップリカクルリラ/サイベックスシローナ/gumode/heekinaritziastock",
       "group_id": "0d159f81b3",
@@ -1699,6 +1636,51 @@
       "cluster_key": "おしりふきも紙おむつもまとめ買いがお買得12月紙おむつセールを11月27日より開催",
       "first_seen": "2026-11-30",
       "last_delivered": "2026-11-30",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5nqnb0tfflz1fvclnhofv2tgy5axrwys13x2vdtvjmbesxr1pvnhlmx3dgu0h4y092rwvyuxvmyxu0tmrvtxg5bdlcotflcextaxlhcdvstjfpvm5wrzh0ehpqsi1cow9vd1e?oc=5",
+      "title_norm": "実際に使用したママ・パパの本音の口コミで選ばれる2026babiewベストベビーグッズアワード葉酸サプリ部門で毎日葉酸＋鉄これ1粒が第1位を獲得",
+      "group_id": "1ed1ef5fc2",
+      "cluster_key": "実際に使用したママ・パパの本音の口コミで選ばれる2026babiewベストベビーグッズアワード葉酸サプリ部門で毎日葉酸＋鉄これ1粒が第1位を獲得",
+      "first_seen": "2026-12-01",
+      "last_delivered": "2026-12-01",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5jbdytmdvwak1hmwfpvzzeq3jsqtlrbuvwy3nntvpfthlqulvxtmo4bxbzrhdjbnzpvtkwahl0atawzndsnwnzbffoemrstujxt3nubdhlbgtxnndqae9orgpvmnpmsue4chc?oc=5",
+      "title_norm": "アニメおでかけ子ザメ×ベビー子ザメ新商品が12月4日よりむにゅぐるみパティオ店頭＆公式ecサイトにて販売決定",
+      "group_id": "a506e691e6",
+      "cluster_key": "アニメおでかけ子ザメ×ベビー子ザメ新商品が12月4日よりむにゅぐるみパティオ店頭＆公式ecサイトにて販売決定",
+      "first_seen": "2026-12-01",
+      "last_delivered": "2026-12-01",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5nukutrnzlwvdermvkz29iakfoclv3mwm1zupywndtykvzwu45chjsu29xskhablv6uutxc3zvnjnnmwdxnnizugzimkhjadn0su41evpvuw10bgo5cu16nu5lzzz2anq1uhc?oc=5",
+      "title_norm": "refavitalwearベビーの特別なクリスマスギフト関西初登場アイテムも",
+      "group_id": "0f7d850709",
+      "cluster_key": "refavitalwearベビーの特別なクリスマスギフト関西初登場アイテムも",
+      "first_seen": "2026-12-01",
+      "last_delivered": "2026-12-01",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5vn1jjqwuwanrxd1nivjffa29zuf92nnffrk5svgdhxzcwvxjscnzickiwtxhvuldidzbjcvzycw1kv2tswet6d3zpsjvwbujhcxc2r2dkwwttszbhoes0tevqzvd2du9orue?oc=5",
+      "title_norm": "ベビー用品ブランドcoluluのアイテムが多くの方に選ばれています",
+      "group_id": "3a72bb188b",
+      "cluster_key": "ベビー用品ブランドcoluluのアイテムが多くの方に選ばれています",
+      "first_seen": "2026-12-01",
+      "last_delivered": "2026-12-01",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte11wkzytwy1ew5cs05ndfvvdjz4zhzrtnrtmnruyvjsnhjhn3lyynbnnezomwtnbwvtnwdarc1ud1izawfjem9sy19jaevlaexvruvacjbdbuhkafbpekfkdfz2a2d3v0p2mke?oc=5",
+      "title_norm": "韓国発ベビー・キッズ服ブランドモイモルンキッズ時計とコラボ撮影会を開催阪神梅田本店にて1日限りのスペシャルなイベントをお届け",
+      "group_id": "12366e04ba",
+      "cluster_key": "韓国発ベビー・キッズ服ブランドモイモルンキッズ時計とコラボ撮影会を開催阪神梅田本店にて1日限りのスペシャルなイベントをお届け",
+      "first_seen": "2026-12-01",
+      "last_delivered": "2026-12-01",
       "delivered_count": 1
     }
   ]
