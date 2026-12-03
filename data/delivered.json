@@ -1,60 +1,6 @@
 {
   "articles": [
     {
-      "url_norm": "https://news.google.com/rss/articles/cbmizkfvx3lxtfb3owdmemzyew9dadjxqvjzd1robedwu3fomwzyd1izmhpume5irmdmdjutoxlhr3zyb0l0mkjuzlzfmhbxnzutnnnzbfpzufzbythknf9zzex1dtu0yk5fnknvv0nhdw?oc=5",
-      "title_norm": "360度回転式チャイルドシートおすすめ5選コンビthes/アップリカクルリラ/サイベックスシローナ/gumode/heekinaritziastock",
-      "group_id": "0d159f81b3",
-      "cluster_key": "360度回転式チャイルドシートおすすめ5選コンビthes/アップリカクルリラ/サイベックスシローナ/gumode/heekinaritziastock",
-      "first_seen": "2026-11-03",
-      "last_delivered": "2026-11-03",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiu0fvx3lxte9atxhxtmjna25tmfrhexg1twnudtf5dgjfs1blc25yeup4wgwxoe04tnptemr6atn5m1vhukw0m0xvzel0dtkzyjbomheyzw1waezr?oc=5",
-      "title_norm": "ニトリの抱っこ紐ケープ・3wayポンチョなどnウォームベビー用品が登場",
-      "group_id": "554546039f",
-      "cluster_key": "ニトリの抱っこ紐ケープ・3wayポンチョなどnウォームベビー用品が登場",
-      "first_seen": "2026-11-03",
-      "last_delivered": "2026-11-03",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxtfbtvwlmu1b0r21oq0rpngvusmxst3vea256wfm5sxvhsmvjbvrfndm3vvhyvnpjuhzknheyq08zmuu5vnlsvwqxrvfwqk5nak1paly5n0zpzxbldtblekuyrnrnodixbmlfbee?oc=5",
-      "title_norm": "トラベルベビーカーternxcarryonmakuake公開から9分で超超早割リターンが完売",
-      "group_id": "2db9c5baf3",
-      "cluster_key": "トラベルベビーカーternxcarryonmakuake公開から9分で超超早割リターンが完売",
-      "first_seen": "2026-11-03",
-      "last_delivered": "2026-11-03",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmizkfvx3lxtfbzawtmbexwbjhlzw9pwwu2b3rhsklzv0norgj1m2d5m3uxse1kouvqs29krjfjvtz0ajfgdmjwenlkvwrzylfddxzic0ptnda3b0hjmnzjtvferf9qoglsdmhkm2gzuq?oc=5",
-      "title_norm": "今週激安商品babybjörn抱っこ紐アカチャンホンポ限定カラー抱っこひも・スリング｜aupayマーケット",
-      "group_id": "3b08490804",
-      "cluster_key": "今週激安商品babybjörn抱っこ紐アカチャンホンポ限定カラー抱っこひも・スリング｜aupayマーケット",
-      "first_seen": "2026-11-03",
-      "last_delivered": "2026-11-03",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiekfvx3lxte1kbtjwz0jnvm03cvnfszjjbkxytvbzykpitmu4wfo4x2n4bzgzb3rkzfh4am93um53mvjeuk9xt29otgljek9byzyyvwzmczrxnjn5bnpfmutuudricehpvdrssfjlofi4bvrqt3nkmuxfsxzvow9zq0x3?oc=5",
-      "title_norm": "スーツケースを兼ねたベビーカーターンエックスキャリーオンが初上陸",
-      "group_id": "c8b8d059af",
-      "cluster_key": "スーツケースを兼ねたベビーカーターンエックスキャリーオンが初上陸",
-      "first_seen": "2026-11-03",
-      "last_delivered": "2026-11-03",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiv0fvx3lxte9kb0s2vkdjzgxsvtrkntdfv1ndvlveujjweezobwv3dvjqlunqtgdkejvzy0lsvkxlbgjodxqtcw52d0hywuhgu2vmduvjdzrtre9raexmbw?oc=5",
-      "title_norm": "サンリオキャラクターズチャイルドシートチャームの設置場所・発売日・ラインナップ｜ガチャガチャ",
-      "group_id": "6957043849",
-      "cluster_key": "サンリオキャラクターズチャイルドシートチャームの設置場所・発売日・ラインナップ｜ガチャガチャ",
-      "first_seen": "2026-11-03",
-      "last_delivered": "2026-11-03",
-      "delivered_count": 1
-    },
-    {
       "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5on0lrb3bzzddwefitsmm1bw1ed0xhwgrxvmx1eunfznnua2vxnmtznu03mzrpegrrbxpuv0dumtq4ykvpq1vkatzuodu3dgdpekpgwnrfd01ty3o4ne52c2fmsjrcrnc3nee?oc=5",
       "title_norm": "日々の育児に彩りと上質さをpeanutsbabyの新作ベビーアイテムを赤ちゃん本舗で販売開始",
       "group_id": "6af68b0327",
@@ -1762,6 +1708,114 @@
       "cluster_key": "先輩ママに選ばれた大人気・妊娠ボディケアアイテムママ＆キッズナチュラルマーククリーム2026babiewベストベビーグッズアワード妊娠線予防クリーム部門で第1位を受賞",
       "first_seen": "2026-12-02",
       "last_delivered": "2026-12-02",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiu0fvx3lxte1unmftwfpauhczqunryl9ldzniada1uxdvam10ctf4oufzbhbtsge3eue3c3v2zlpoa0vybupadgrdmujtbnrbuw1lakrxvjm4shz3?oc=5",
+      "title_norm": "調査レポート：粉ミルク市場調査2026",
+      "group_id": "14d465f19e",
+      "cluster_key": "調査レポート：粉ミルク市場調査2026",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmirefvx3lxtfb1blbjoezide5nttfiuwzueudon0nftvyyunvlyzzsajrxquvsuhp0ajncalhszlfzmkr1yxhzbevwcvjw?oc=5",
+      "title_norm": "調査レポート：b型ベビーカー市場調査2026",
+      "group_id": "cf70d60f5c",
+      "cluster_key": "調査レポート：b型ベビーカー市場調査2026",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte83cgpub0v0auhfouvqreq1r2dsn1fnexltsmhacgzjy1jwbg9xrjdfy0djmdq0y21feevhujdjawp2v1ryodjru1pvdfv2udbqb1ljtkdbwnl0defvmnvunurcdfzsyvhnuee?oc=5",
+      "title_norm": "西松屋のベビーフード新商品smartangel鉄分きなこを発売",
+      "group_id": "196e6b69f9",
+      "cluster_key": "西松屋のベビーフード新商品smartangel鉄分きなこを発売",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmivefvx3lxtfbiztlicwtjefg4qw5pakntbu1xdtdzvwpkcndllwz1mfvhqndiotfibc02cdjxqlvvzg5dadmtx21pcw5oywtyefnhbuhqri0xd2zmdq?oc=5",
+      "title_norm": "】ピジョン保育園の栄養士監修",
+      "group_id": "4274f6f202",
+      "cluster_key": "】ピジョン保育園の栄養士監修",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiiafbvv95cuxqawvrmwzhu3fvzvdmruhutu0tthbxswvroeljn0tmsghozlbydnd2zzh0efznt2xlvk96t1fbnevfzlbjd3bjddhovujhz0xtxzhdt1n2nk9fqlbuuutomfyxcm5wvdnpzk0tz0u4dtdnuvbyreuzlxp0u1fxluvnwdjmu20xdtl4?oc=5",
+      "title_norm": "新生児から使えるチャイルドシートthesロッタzhの新色をアカチャンホンポで発売",
+      "group_id": "6cb3fdc979",
+      "cluster_key": "新生児から使えるチャイルドシートthesロッタzhの新色をアカチャンホンポで発売",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte53ntldbvzqnhzpexo0di1nnhzobmr5ytviszhmumnnnetvstdstmkxtw9dqjflahrzohbux2vhatctvvatele4t2tdmjzvuvdmtmpyvzddume5zejjvhbzukvwnfrbui0xlxc?oc=5",
+      "title_norm": "赤ちゃん※1・子どもの肌を考えたノンケミカル処方のuvがリニューアルすばやく広がる新なめらかジェルクリームで紫外線から負担感なくしっかり守る",
+      "group_id": "e9677f8243",
+      "cluster_key": "赤ちゃん※1・子どもの肌を考えたノンケミカル処方のuvがリニューアルすばやく広がる新なめらかジェルクリームで紫外線から負担感なくしっかり守る",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiiafbvv95cuxqnkk0oupis21ktezveldfbhd4ttzfslg5v1jvy0dvv2tpmdhqv0diuwcynno4a1zvzjvhchnfofh1vwfzv1hyofhtctkwegtmtdytmxfdqmhhuwhxdzrjouz1aldeeldvnwmzc2rqdvj1rzhhczf4bxfbejbvzxvnzwq0nupsaw5h?oc=5",
+      "title_norm": "赤ちゃん本舗・江崎グリコが大阪・東京の2会場で冷凍幼児食cotote試食イベントを実施",
+      "group_id": "ac489c1703",
+      "cluster_key": "赤ちゃん本舗・江崎グリコが大阪・東京の2会場で冷凍幼児食cotote試食イベントを実施",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte9fzu1wndnjeuvjmtbiowl4t2fwrfhknnm4tu9ivupktlqzmlrsaxb6rfjha0lqmuffamgxthm5uzvotektumpjt1zqsnrwrw05n1rhnha1c0pkbhjnve93a0q1ejdknmlkmee?oc=5",
+      "title_norm": "必要な機能をもっと手軽にkeiyo車載用ベビーモニターamazonで初めてのミマモan-m037を発売",
+      "group_id": "3721eb4016",
+      "cluster_key": "必要な機能をもっと手軽にkeiyo車載用ベビーモニターamazonで初めてのミマモan-m037を発売",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiiafbvv95cuxqy19ltwphslzurnpayxi0rmz0exy0yjd5ejzvvk5dyu8totfza1dvwwzrntfqdjndqw01zk9ndgdjnuk2vwrgwjjgcxu5sfnvlur4yxq1b1zrxznqckdewkpxrvltm1bptu8xeda5wkxdbuetcnlbdxdncjrvt2jyngxzbms2v0oy?oc=5",
+      "title_norm": "2日間で1,900名以上がブースへ来場アカチャンホンポがマタニティ＆ベビーフェスタ大阪2026に出展足の計測会や出産準備相談会など子育てファミリーをサポート",
+      "group_id": "7e3ca10879",
+      "cluster_key": "2日間で1,900名以上がブースへ来場アカチャンホンポがマタニティ＆ベビーフェスタ大阪2026に出展足の計測会や出産準備相談会など子育てファミリーをサポート",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte4xofvna3a3q2czzkn6tvf3szk0qu9fmlnylwl2nmjudxdhmdz6zjniyutxq2twxzlvv1rdczz6bjntdw02smjzx2u1rehuwxppwmi5qnlyogktuxyxrhnkcxduuu9rrerhunc?oc=5",
+      "title_norm": "まほうびんのベビーストローマグストローマグ用ホルダーストラップを12月1日新発売",
+      "group_id": "93f11be13c",
+      "cluster_key": "まほうびんのベビーストローマグストローマグ用ホルダーストラップを12月1日新発売",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxtfbmrw1qbxbtb2yxended0qzbtu2yxrwbmy2mtnkaedrrgyzwvbszvm2nv95ev9yz2njc2ltdi14nja4dfrmv0ffnwg4enpfb0rpsllmclprc0jptzjxofj1qzhytnjwaefnq0e?oc=5",
+      "title_norm": "助産師に商品を勧められたママの82.4％が購入と回答ママ・ベビー商品の購買行動を独自調査",
+      "group_id": "fb0412748e",
+      "cluster_key": "助産師に商品を勧められたママの82.4％が購入と回答ママ・ベビー商品の購買行動を独自調査",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte9razlny3zjakuzstb1buczm3rtmfzicjnzugtuajvtukx3y0ldem5yempjre8wdxy3u0haus1ong8ztmpvbvfwcxq4ltjueeddyuezndjia1zwvzjvt19aum82u2gzztgtbve?oc=5",
+      "title_norm": "韓国発ベビー・キッズ服ブランドモイモルン2026年クリスマスコレクションを紹介会員限定の無料ラッピングやポイント付与も実施",
+      "group_id": "98986cefc8",
+      "cluster_key": "韓国発ベビー・キッズ服ブランドモイモルン2026年クリスマスコレクションを紹介会員限定の無料ラッピングやポイント付与も実施",
+      "first_seen": "2026-12-04",
+      "last_delivered": "2026-12-04",
       "delivered_count": 1
     }
   ]
