@@ -1,33 +1,6 @@
 {
   "articles": [
     {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5on0lrb3bzzddwefitsmm1bw1ed0xhwgrxvmx1eunfznnua2vxnmtznu03mzrpegrrbxpuv0dumtq4ykvpq1vkatzuodu3dgdpekpgwnrfd01ty3o4ne52c2fmsjrcrnc3nee?oc=5",
-      "title_norm": "日々の育児に彩りと上質さをpeanutsbabyの新作ベビーアイテムを赤ちゃん本舗で販売開始",
-      "group_id": "6af68b0327",
-      "cluster_key": "日々の育児に彩りと上質さをpeanutsbabyの新作ベビーアイテムを赤ちゃん本舗で販売開始",
-      "first_seen": "2026-11-04",
-      "last_delivered": "2026-11-04",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiu0fvx3lxte5kdme5bfrbvwfluudimu5gy2pzlvf1lwnwmf9wmwm0lwfzyjk5bf9xv1l0nxfsaxvzyvvnwklasi1qu3dmcgdnzwwtsuqwqxlgzxzz?oc=5",
-      "title_norm": "スタイが100円に抱っこ紐やベビー服もお得なコニー感謝祭が11/5から",
-      "group_id": "c91b0b0ac2",
-      "cluster_key": "スタイが100円に抱っこ紐やベビー服もお得なコニー感謝祭が11/5から",
-      "first_seen": "2026-11-04",
-      "last_delivered": "2026-11-04",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte83s2pwymsywlfmyljntkprc2npogfhovayzjrabu9ebl9rb043etnsmjfjrgtmn3lubfjjb1hkrmhmqkdlqnhoq1dxvfbdt01xcgpkbzvcczjtemr1x0f4tm5nyljqmfdnule?oc=5",
-      "title_norm": "冬の乾燥シーズン到来子育て中の約2人に1人が赤ちゃんの乾燥・カサカサを経験冬本番を前に聞いたスキンケア選びの実態",
-      "group_id": "6cb0a44394",
-      "cluster_key": "冬の乾燥シーズン到来子育て中の約2人に1人が赤ちゃんの乾燥・カサカサを経験冬本番を前に聞いたスキンケア選びの実態",
-      "first_seen": "2026-11-04",
-      "last_delivered": "2026-11-04",
-      "delivered_count": 1
-    },
-    {
       "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte9at2zkbu9es1mws3llve11sfrlv1fqykttd1lkdnrral9adnpivtvuczzbcfreumnlejbfzvhdclhcxzztuve2ejrvzkyzsxo5ujjmodjqyufdadrsluxsqkw0rdzsnlbvb2c?oc=5",
       "title_norm": "アカチャンホンポベルモール店ベビーカー走行体験スペースなどが追加されパワーアップして2026年11月13日リニューアルオープン",
       "group_id": "fd795f315c",
@@ -1861,6 +1834,60 @@
       "cluster_key": "cybexがチャイルドシートの新モデルを発売岩貞るみこてぃ先生が語る子どもの安全を守る選び方・使い方",
       "first_seen": "2026-12-04",
       "last_delivered": "2026-12-04",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxtfbjaffyq3lhcgphewp4ntdtexhkdg5rau1jbevrtkjgz0zqum9hvuzwwurmtktza3jzeedcvtj4rmq0owvcrjzweerymnjkr0nwvwffbdflvdjrrlhavdlimf9gcfjiz2jbwnc?oc=5",
+      "title_norm": "先輩ママパパ＆baby-moスタッフに選ばれましたママ&キッズの8アイテムがベストマタニティ＆育児グッズを決めるbaby-mogoodsaward2027の7部門でno.1を受賞",
+      "group_id": "1b7fe1fac5",
+      "cluster_key": "先輩ママパパ＆baby-moスタッフに選ばれましたママ&キッズの8アイテムがベストマタニティ＆育児グッズを決めるbaby-mogoodsaward2027の7部門でno.1を受賞",
+      "first_seen": "2026-12-05",
+      "last_delivered": "2026-12-05",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiwkfvx3lxte5mtne4dc1mrg9ouxrhuhdsatmzatlvwxpstfbmsjz6t2nms1hpwuppuhdgr1uyqjbhddq5luzpb1zwmfg2a01kukfbunrqenhysjvszlf3bvnrzw?oc=5",
+      "title_norm": "サーモスの保冷ができるベビーストローマグが全パーツ食洗機対応にリニューアルさらに持ち運びに便利な専用ストラップも新登場で12月1日よりアカチャンホンポにて先行販売開始株式会社赤ちゃん本舗|上毛新聞電子版｜群馬県のニュース・スポーツ情報",
+      "group_id": "ae9f9d8544",
+      "cluster_key": "サーモスの保冷ができるベビーストローマグが全パーツ食洗機対応にリニューアルさらに持ち運びに便利な専用ストラップも新登場で12月1日よりアカチャンホンポにて先行販売開始株式会社赤ちゃん本舗|上毛新聞電子版｜群馬県のニュース・スポーツ情報",
+      "first_seen": "2026-12-05",
+      "last_delivered": "2026-12-05",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmivkfvx3lxte9tyjd6nk9ynmxxwc1zbujtawfkndzqu1jlevjfrtjlczvrnhvntjlntxnudtmychh4rkz2eudjsuzfenfrbvvrdejvnvjddwg3yurtr1rr0gfbqvvfexfmtwm2v2rcn0fgadlqu2syqm53vldqzjdqtxbbnw0wvdvqzg8zefbvmhnwbhdindq2bdbomhdhwxe2awlrve9ivxrsq0jkvkg2wm1adml2u05bs0xbdw?oc=5",
+      "title_norm": "ベビー用紙おむつ自動販売機が全国に拡大中飲料メーカー・ダイドーが紙おむつ自販機の展開に踏み出したワケ",
+      "group_id": "c1058ebae4",
+      "cluster_key": "ベビー用紙おむつ自動販売機が全国に拡大中飲料メーカー・ダイドーが紙おむつ自販機の展開に踏み出したワケ",
+      "first_seen": "2026-12-05",
+      "last_delivered": "2026-12-05",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxtfbbnhbwrnbxbdv4q0gyv0f2shq4uzzsdkswrmqyz2k4mthkdfl4b29lwuq4bkhtzvdxcgfevi00ylrsq2lbvc1rdgpqwuf0cxnqtfj0ru5xvm9qluuts2loaujpwxvqb19hsgc?oc=5",
+      "title_norm": "miteraorganicsマタニティクリームがママリ口コミ大賞2027妊娠線ケア部門を受賞",
+      "group_id": "22ed22f926",
+      "cluster_key": "miteraorganicsマタニティクリームがママリ口コミ大賞2027妊娠線ケア部門を受賞",
+      "first_seen": "2026-12-05",
+      "last_delivered": "2026-12-05",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiz0fvx3lxte9xn3e5qwfjuxfxogjrexe5whbav2vhutbrztnhz3yzstlhtlfyanrbwth3vklinheyotrksfmwtdbnqzb5tdjftgtuehk5oww5texintdgsefsnhf0b3lvm2nqqm1syke?oc=5",
+      "title_norm": "#138鈴木おさむ月曜日の社長2026年11月30日営業138日目：お客様株式会社赤ちゃん本舗代表取締役社長味志謙司さま",
+      "group_id": "230f3ea450",
+      "cluster_key": "#138鈴木おさむ月曜日の社長2026年11月30日営業138日目：お客様株式会社赤ちゃん本舗代表取締役社長味志謙司さま",
+      "first_seen": "2026-12-05",
+      "last_delivered": "2026-12-05",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiiwfbvv95cuxntmpgdzq3n1z0snm5yle2vgs5euh2r2z5s0v3eujmdtnjnmfbsdbhz1hieeq5t09wrknlnk04wdntwu5otdb1btu1r3izek5ws2vkutnrsknvcdzfr0dyumhntvawbtjddfvlddvsqmrkqwezohh4u2o5dkgxz3bumtvmq2w0chrjdnpn?oc=5",
+      "title_norm": "実機を体験した助産師の約9割がe-102を保護者に紹介したいと回答乳児用体動センサベ",
+      "group_id": "884b1c3291",
+      "cluster_key": "実機を体験した助産師の約9割がe-102を保護者に紹介したいと回答乳児用体動センサベ",
+      "first_seen": "2026-12-05",
+      "last_delivered": "2026-12-05",
       "delivered_count": 1
     }
   ]
