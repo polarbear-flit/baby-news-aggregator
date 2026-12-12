@@ -1,69 +1,6 @@
 {
   "articles": [
     {
-      "url_norm": "https://news.google.com/rss/articles/cbmivefvx3lxte1fazvfdk1lu1hpd3a4ctljaglxweizrdzovg9mykromg05s2z2ynf6cm5yu1fonefxvjhxrnp5c2nlnuq4vgzwvez4nuzpcwk1znhruw?oc=5",
-      "title_norm": "７歳まで使えるチャイルドシート＝コンビ",
-      "group_id": "13d818b577",
-      "cluster_key": "７歳まで使えるチャイルドシート＝コンビ",
-      "first_seen": "2026-11-11",
-      "last_delivered": "2026-11-11",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmivefvx3lxte5kcgl4dmxfwk05uk9qz1jxltawrhbgeetrmjn2vzzvzwp4mdhzvm1qoxjbtk1pu1bcszfkbml3enpgszdwy1r2r1rmc2hhvhuwsm00wa?oc=5",
-      "title_norm": "親子のための機能がつまった折りたためるベビーベッドアップリカココネルエアーリュクス",
-      "group_id": "2881ce2564",
-      "cluster_key": "親子のための機能がつまった折りたためるベビーベッドアップリカココネルエアーリュクス",
-      "first_seen": "2026-11-11",
-      "last_delivered": "2026-11-11",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmidefvx3lxte5roxeytdzlq0pnq1nhunc5svfvyy0yexlnzjhyuedmrgzxq20tbje3rufrzw1gwgxmynjoreo2u0rit0zjagxxmnpkd1zjrmlrb1hiylzucklosgzvog14rkftodf1lwnrsnddrgfsogtqy28x?oc=5",
-      "title_norm": "韓国godopartnersk-ベビーeliciaを2000億ウォン規模で買収推進…初のバイアウト案件となるか",
-      "group_id": "5c19083cd5",
-      "cluster_key": "韓国godopartnersk-ベビーeliciaを2000億ウォン規模で買収推進…初のバイアウト案件となるか",
-      "first_seen": "2026-11-11",
-      "last_delivered": "2026-11-11",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte4tt1nzyna5cu0yb3zcyux3tmtruno5umtkwxjewfdnddfuc2jlafbsnzhcm1fxmtzomuxbzlrlqjfnc2rnbxy2vfdntuxitkxizg5fvwh2rkfoadhdtll6q05mwwfqownqrhc?oc=5",
-      "title_norm": "ユニ・チャーム妊娠・出産や女性疾病に関する備えの実態調査を実施",
-      "group_id": "e3b91dabbb",
-      "cluster_key": "ユニ・チャーム妊娠・出産や女性疾病に関する備えの実態調査を実施",
-      "first_seen": "2026-11-11",
-      "last_delivered": "2026-11-11",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiaefvx3lxte5wttb1yxgwugzcdmvymtzznlnezhutcgg1u3djtdlmcgdntjrpuhbiqmhbdenldljtuwlgzuvgdzbqb05lq3vmdfpvddzacw16bflrtgottlppckr2tug2ttdlr201y1vb?oc=5",
-      "title_norm": "チャイルドシートの使用義務拡大検討警察庁が有識者会議設置",
-      "group_id": "2c5591c3a5",
-      "cluster_key": "チャイルドシートの使用義務拡大検討警察庁が有識者会議設置",
-      "first_seen": "2026-11-11",
-      "last_delivered": "2026-11-11",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmia0fvx3lxte03r3zwsvu1of9hshhrawdnmxoyuhztbwwwa1rnahlwvknlctvkaxi3qnjpwgt2bvnoaxpfwmnpu0pjdhvtvkvtnmtrnuvmmznpreg5y0eyb1bpmflrderxuhz0emx3smu4cznj?oc=5",
-      "title_norm": "チャイルドシート基準見直しへ６歳以上新たに身長考慮を検討",
-      "group_id": "19aae65dc1",
-      "cluster_key": "チャイルドシート基準見直しへ６歳以上新たに身長考慮を検討",
-      "first_seen": "2026-11-11",
-      "last_delivered": "2026-11-11",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmivefvx3lxte9pbwpoqkfirmhocw8yd3dewhrbete5txrcofvkwffsaw1pyvhoaunnbwmzdeq1tfjsyu9fyndkr3h2qjrmrnv1nxlls0divwkxquu4lq?oc=5",
-      "title_norm": "冬の乾燥シーズン到来子育て中の約2人に1人が赤ちゃんの乾燥・カサカサを経験冬",
-      "group_id": "c1dd96730c",
-      "cluster_key": "冬の乾燥シーズン到来子育て中の約2人に1人が赤ちゃんの乾燥・カサカサを経験冬",
-      "first_seen": "2026-11-11",
-      "last_delivered": "2026-11-11",
-      "delivered_count": 1
-    },
-    {
       "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte1hd2fmtwrpagxxr0rtndh0q0e5t3z5r1fjmkmya29vrldkz1jvluhrq05jtghcuenvq3pnwv9ou1zqdfzwbdl1oddobmfhmg1umm1bwhy2wxpvnhptdnddtudobwz2c2zosle?oc=5",
       "title_norm": "nunaベビーキャリアcudl™deux2026年11月20日発売",
       "group_id": "1cfa4a2019",
@@ -1672,6 +1609,42 @@
       "cluster_key": "親子リンクコーデにもふわふわボアを採用したラクダキ抱っこひもの限定モデルが登場",
       "first_seen": "2026-12-11",
       "last_delivered": "2026-12-11",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte1zedddazrhegjiu3peqtg2svrouu1im0eybtrqbu1znfr3bldocnpmrxzoyu9vwlhoexfov29hns0zbgc1vgdou1rjs082d3rmc0y3sldoejb1wg1rd1fvnvrtbfrmm01yaxc?oc=5",
+      "title_norm": "コードレスで目の届くところに赤ちゃんの居場所をネムリラコードレス新色2色を12月26日より販売開始",
+      "group_id": "4c325c0a1c",
+      "cluster_key": "コードレスで目の届くところに赤ちゃんの居場所をネムリラコードレス新色2色を12月26日より販売開始",
+      "first_seen": "2026-12-12",
+      "last_delivered": "2026-12-12",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiykfvx3lxte12zhvgyupobf9xcuffdl9jwljzumxra2zkeg11vmz0wuowahfkbhhomenywkl0n2e3b3blrwk2ce51d2jqttvrmmrgvtuts0q4zl9wtzuwtwgwovvwtmxtn0rn?oc=5",
+      "title_norm": "polbanadvanceが2026babiewベストベビーグッズアワードヒップシート部門第1位を受賞",
+      "group_id": "f13a433c8c",
+      "cluster_key": "polbanadvanceが2026babiewベストベビーグッズアワードヒップシート部門第1位を受賞",
+      "first_seen": "2026-12-12",
+      "last_delivered": "2026-12-12",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmit0fvx3lxte9veengb2xxbnnielm0wnqxaxhxngrkowzdcdnrmw1ybenwylb0bklfmfbxzk1qn1dtx0nut2zeaupmqun2ywditwjzwwffc0e?oc=5",
+      "title_norm": "コネクテッド哺乳瓶ウォーマー市場調査会社が贈る：売上規模・調べ方・分析手法",
+      "group_id": "a8f7df2a39",
+      "cluster_key": "コネクテッド哺乳瓶ウォーマー市場調査会社が贈る：売上規模・調べ方・分析手法",
+      "first_seen": "2026-12-12",
+      "last_delivered": "2026-12-12",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiu0fvx3lxte5hufm5wejtzlbzzvbps2h0oxzuwjzwdhetvznvuvllvgxjnwg5shfwuhn1ogrfmvn4qmlwsc1kzdlhadnpzwflzufwcndmv2fastlz?oc=5",
+      "title_norm": "チャイルドシートに座らせれば安心は間違い年末年始の車移動前に知っておきたいハーネスの締め方と安全な乗せ方を専門家が解説",
+      "group_id": "dac83a5084",
+      "cluster_key": "チャイルドシートに座らせれば安心は間違い年末年始の車移動前に知っておきたいハーネスの締め方と安全な乗せ方を専門家が解説",
+      "first_seen": "2026-12-12",
+      "last_delivered": "2026-12-12",
       "delivered_count": 1
     }
   ]
