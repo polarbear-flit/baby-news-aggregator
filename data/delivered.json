@@ -1,15 +1,6 @@
 {
   "articles": [
     {
-      "url_norm": "https://news.google.com/rss/articles/cbmibefvx3lxte5hyuhrwxlav0nplunqdvy5dgfvovbsbhc1ctlcvfq0v2rxrkt5z25oyk5ca1vqqjlfy2hsouh2m1rht010vi15wnhtt01xmjrpqvzxevlhnflqy0zzykhyauvcm254zmz6sjjuzq?oc=5",
-      "title_norm": "ピジョン米ベビー用品会社を買収610億円投じ販路開拓",
-      "group_id": "1fa71f602a",
-      "cluster_key": "ピジョン米ベビー用品会社を買収610億円投じ販路開拓",
-      "first_seen": "2026-11-17",
-      "last_delivered": "2026-11-17",
-      "delivered_count": 1
-    },
-    {
       "url_norm": "https://news.google.com/rss/articles/cbmiv0fvx3lxte9ysjldm3joowf0znexanvqbkf0rjnqyll1skfxd2mzm1nqdxn3mvluehj6njbzewnodgpuauhxwxizzhzadw1lnk1sodi1emfftkg5dja5rq?oc=5",
       "title_norm": "ピジョンが大幅続伸､米ベビー用品企業買収を買い材料視",
       "group_id": "29dd9ad53f",
@@ -1573,6 +1564,78 @@
       "cluster_key": "新作モノマネはvivant・ドラムちいかわ島田麻央体外受精で苦労してできた子を守り抜きたい",
       "first_seen": "2026-12-17",
       "last_delivered": "2026-12-17",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte9joha0ls1qmzq0vnjnawzauvr5owrvvur3utn0dnnws1npafa2evnnmkxzbxhkzhlocmrzdtlwrm5pdxvucgvtcwu3m0ttr3d3qw5kvgvlmmvoy0fnznvjoxlrzkkxyzbmbfe?oc=5",
+      "title_norm": "gapベビー向けの最旬コレクションwintermarinerを発売中",
+      "group_id": "8f1f2043cb",
+      "cluster_key": "gapベビー向けの最旬コレクションwintermarinerを発売中",
+      "first_seen": "2026-12-18",
+      "last_delivered": "2026-12-18",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmilafbvv95cuxpz2y4vufgoe9kbjg4rhhxdddyzexfvha0rg84nhdgmmhvwxbwr3fyrhjdunluwk93senuy2fot1zycnbmc1pyq01edty0nzrvcu9cz2o5wmw0aepkt1e0vzvzzmtkrnbxwuxdbmd3wxdic1r3zudozutwmnhmcwtldxvnlwm3zevtsevsenf1lw9ra2vx?oc=5",
+      "title_norm": "神奈川県にレカロスタイル湘南平塚がオープンチャイルドシートから本格デスクチェアまで展開",
+      "group_id": "d4a7161d07",
+      "cluster_key": "神奈川県にレカロスタイル湘南平塚がオープンチャイルドシートから本格デスクチェアまで展開",
+      "first_seen": "2026-12-18",
+      "last_delivered": "2026-12-18",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte1scew4nvlxmehwrlhkqvdcmnrbvje0v3dwu3nqq2vhz3lowdl5rkhwvw1ozurryvewbkpgtkxcsvnhn2itmjy5n1rgetrbrknuttbdzdrkcmvpwdlux2pqce5vskd0ajhsmnc?oc=5",
+      "title_norm": "おすとぷっぴー♪音が鳴る赤ちゃんが夢中になる音あそび絵本おしてぷっぴー♪ひつじさんとかくれんぼ12月23日発売",
+      "group_id": "cfc2b6999e",
+      "cluster_key": "おすとぷっぴー♪音が鳴る赤ちゃんが夢中になる音あそび絵本おしてぷっぴー♪ひつじさんとかくれんぼ12月23日発売",
+      "first_seen": "2026-12-18",
+      "last_delivered": "2026-12-18",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte8xt2nwdudlbnbzsenpwmzfvuxvb2xxzhjwwk9mcum5wxrevxa4vw9qntgtnmhhvuwtlxvyc2revxi0txhtsm1prxlfz0p5mjextxrcouw2zdjfa3d1zu1vmnl3v0lbruswenc?oc=5",
+      "title_norm": "設置型ベビーケアルームmamaro™をミスターマックス松橋店に設置しました",
+      "group_id": "2f8db70add",
+      "cluster_key": "設置型ベビーケアルームmamaro™をミスターマックス松橋店に設置しました",
+      "first_seen": "2026-12-18",
+      "last_delivered": "2026-12-18",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte9nr2vprglhsg5qz2uwb0p5m0u0lwf0c2qxn0p4qtbivl9ivlnumnbcndhswnnhumlwv1jhuwhfumfketfpvtriujhiegrsagn5q01lz1uwx1p0s3btvhpjrhplew9gnjnsu1e?oc=5",
+      "title_norm": "屋外設置型ベビーケアルームmamarosolana™を宮崎県に常設設置｜12月の自治体総合フェアでは地域の未来を考える特別セミナーへ登壇",
+      "group_id": "7bb524fd32",
+      "cluster_key": "屋外設置型ベビーケアルームmamarosolana™を宮崎県に常設設置｜12月の自治体総合フェアでは地域の未来を考える特別セミナーへ登壇",
+      "first_seen": "2026-12-18",
+      "last_delivered": "2026-12-18",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmir0fvx3lxte9mts00mldnu0dcnmh4sw5jvhk2y2jhew5ydjvlsfbrqknlvdbxazdccw5qqkm1a1eywuvpmgr3lwftdg9nbnk0?oc=5",
+      "title_norm": "hoppebabyfood7〜8か月頃向けのおじや3種類を発売",
+      "group_id": "2c8ba098b6",
+      "cluster_key": "hoppebabyfood7〜8か月頃向けのおじや3種類を発売",
+      "first_seen": "2026-12-18",
+      "last_delivered": "2026-12-18",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5xnmjdddfyt1vtmxjgemd5bnhrrny0wkj0mlhxyzrnwedmvtnluupkt0jxodjxcfrfd2k2luq2zw9qqklbyv9irduzou1wa01jajd2vtfqrwlneeztwfvpqjhjz2htdhdhy1e?oc=5",
+      "title_norm": "事前に知りたかったこと1位は保湿を始める時期やタイミング",
+      "group_id": "fb343d3b5b",
+      "cluster_key": "事前に知りたかったこと1位は保湿を始める時期やタイミング",
+      "first_seen": "2026-12-18",
+      "last_delivered": "2026-12-18",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte9jzjjwbufhv09yze13nvfyr0zmce9gmenpdlnkci1pwerouljwq0nmve01vg1hzndxmlzmymttm0nbafq2dwltyxzucfozm2juburwrzfiadhwoffcq1hxzfv4y1ozec1fs3c?oc=5",
+      "title_norm": "設置型ベビーケアルームmamaroを上牧町に2台設置しました",
+      "group_id": "13d8fc15d1",
+      "cluster_key": "設置型ベビーケアルームmamaroを上牧町に2台設置しました",
+      "first_seen": "2026-12-18",
+      "last_delivered": "2026-12-18",
       "delivered_count": 1
     }
   ]
