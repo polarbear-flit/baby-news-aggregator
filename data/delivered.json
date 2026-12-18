@@ -1,33 +1,6 @@
 {
   "articles": [
     {
-      "url_norm": "https://news.google.com/rss/articles/cbmiv0fvx3lxte9ysjldm3joowf0znexanvqbkf0rjnqyll1skfxd2mzm1nqdxn3mvluehj6njbzewnodgpuauhxwxizzhzadw1lnk1sodi1emfftkg5dja5rq?oc=5",
-      "title_norm": "ピジョンが大幅続伸､米ベビー用品企業買収を買い材料視",
-      "group_id": "29dd9ad53f",
-      "cluster_key": "ピジョンが大幅続伸､米ベビー用品企業買収を買い材料視",
-      "first_seen": "2026-11-18",
-      "last_delivered": "2026-11-18",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmibefvx3lxtfbpudh1a1rnlunbczrrafewqjixtgfwv3dlchpry3ywdzk3otbptuluetbzqxb1s3i2u2v6bgxbwvjryvo0zjrhsgthu3l5x3zxsgl1uentamxltuq5wxffykm1rwzjtldgy1poda?oc=5",
-      "title_norm": "ピジョン株価連日で年初来高値米ベビー用品会社610億円で買収",
-      "group_id": "a6e83b3c05",
-      "cluster_key": "ピジョン株価連日で年初来高値米ベビー用品会社610億円で買収",
-      "first_seen": "2026-11-18",
-      "last_delivered": "2026-11-18",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmix0fvx3lxte5ttu14mlfysgxltg52njdwdvhtyzfiukfjdwg1vhzqmgg1nvzkq01xzgn1yvvva0vwm2znyw84ag9rumvrzhbxvnjftv9pbwhbngvnvhfxvnjpvurpbuhv?oc=5",
-      "title_norm": "シリーズ累計70万本突破のヒップシートpolbanadvance＆basicがフルリニューアル乗せる手軽さ×寄り添う安心感日本の老舗抱っこ紐メーカーがたどり着いた赤ちゃんが自然と胸に飛び込んでくる新設計ヒップシート11月中旬予約開始・12月1日発売|",
-      "group_id": "e6a22e4d83",
-      "cluster_key": "シリーズ累計70万本突破のヒップシートpolbanadvance＆basicがフルリニューアル乗せる手軽さ×寄り添う安心感日本の老舗抱っこ紐メーカーがたどり着いた赤ちゃんが自然と胸に飛び込んでくる新設計ヒップシート11月中旬予約開始・12月1日発売|",
-      "first_seen": "2026-11-18",
-      "last_delivered": "2026-11-18",
-      "delivered_count": 1
-    },
-    {
       "url_norm": "https://news.google.com/rss/articles/cbmijafbvv95cuxpnxnlohazv2y2aw1ivehdnhuxre9oavbqevk0ufdpngltckxxmjjvlviyzwrwdktmavfsu2fxu25iu0zvlvr3d0pns2m0vhfox3danvhneuztwm4xvndlc2hdyl9rtm9cvglwwwljrmplrm55wjiwy3nia0dxmzfoulfjvgmybg10tzrkstibjafbvv95cuxpnxnlohazv2y2aw1ivehdnhuxre9oavbqevk0ufdpngltckxxmjjvlviyzwrwdktmavfsu2fxu25iu0zvlvr3d0pns2m0vhfox3danvhneuztwm4xvndlc2hdyl9rtm9cvglwwwljrmplrm55wjiwy3nia0dxmzfoulfjvgmybg10tzrksg?oc=5",
       "title_norm": "ピジョン---大幅続伸米ベビー用品企業の買収を発表",
       "group_id": "e0dcbd1448",
@@ -1636,6 +1609,51 @@
       "cluster_key": "設置型ベビーケアルームmamaroを上牧町に2台設置しました",
       "first_seen": "2026-12-18",
       "last_delivered": "2026-12-18",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiwefvx3lxtfbbvkdmluxkq29hu3fqcfe1ne8yvjvgyzjfvhfpr3nhsc1euvy5elhwvgxwm3rmawn2owi5c2for0dkbtlfcdb0sdd3cnl5vkj5v3dorwdjchc?oc=5",
+      "title_norm": "赤ちゃんの安心と使いやすさを追求した日本製チャイルドシートエールベベ・クルットsラクラ2026年12月26日よりアカチャンホンポで先行販売",
+      "group_id": "edd3086ff4",
+      "cluster_key": "赤ちゃんの安心と使いやすさを追求した日本製チャイルドシートエールベベ・クルットsラクラ2026年12月26日よりアカチャンホンポで先行販売",
+      "first_seen": "2026-12-19",
+      "last_delivered": "2026-12-19",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiw0fvx3lxte1bntbpsutseedfbfaysnpythhnulpbrjhqvuo1s2lpqjc4ulrbrwhqyulilxrha1pjohpotdhvtnptadvgluxkzudlejhjb2robxzvn255au1tbue?oc=5",
+      "title_norm": "赤ちゃん本舗と東京都大田区が子育て満足度向上に向けた連携協定を締結",
+      "group_id": "6470f288c2",
+      "cluster_key": "赤ちゃん本舗と東京都大田区が子育て満足度向上に向けた連携協定を締結",
+      "first_seen": "2026-12-19",
+      "last_delivered": "2026-12-19",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmigwfbvv95cuxoclntn1bubvaxb2lzbhzlwlbptdffowrftutwmufzevppdg5mtfnpu2vjdtbabxzwrwvuu1ptmhlea1b2sjzpanb3d2nsztrychrktndkeutuqxzumvv1y3vrdxbfqxncbwm4y21aqngzcu1rzvlts29vczjobgxzakzfma?oc=5",
+      "title_norm": "愛車への試し載せも可能レカロのチャイルドシートを体験できる直営店が湘南平塚に誕生",
+      "group_id": "bbd84c8e46",
+      "cluster_key": "愛車への試し載せも可能レカロのチャイルドシートを体験できる直営店が湘南平塚に誕生",
+      "first_seen": "2026-12-19",
+      "last_delivered": "2026-12-19",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmixkfvx3lxte42etltmlbwsuy1ztrkallqc0piamrovjuymud1t1foewmwa1lrqm9oc0ruwtlpwkfulwf5agtxuuhjmg1hu2nqutnqenbnv01qudjgd21fvuyzc2thmke?oc=5",
+      "title_norm": "親の81%が不安を抱えるチャイルドシート選びこれからの新基準とは",
+      "group_id": "4c44954470",
+      "cluster_key": "親の81%が不安を抱えるチャイルドシート選びこれからの新基準とは",
+      "first_seen": "2026-12-19",
+      "last_delivered": "2026-12-19",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmivkfvx3lxtfbqt2h6uxvmmjvlvevou1mwvtjsskphshhrzunkb0t6cjr2n294ne54q0g2d2pnqw90q2nlbzfvwersr0jfdvixtes2bhzutxe3utzktglb?oc=5",
+      "title_norm": "➈大人用紙おむつリブドゥコーポレーション徳島貞光工場２層構造の吸収体成形",
+      "group_id": "3bc76e542b",
+      "cluster_key": "➈大人用紙おむつリブドゥコーポレーション徳島貞光工場２層構造の吸収体成形",
+      "first_seen": "2026-12-19",
+      "last_delivered": "2026-12-19",
       "delivered_count": 1
     }
   ]
