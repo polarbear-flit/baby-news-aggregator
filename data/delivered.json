@@ -1,33 +1,6 @@
 {
   "articles": [
     {
-      "url_norm": "https://news.google.com/rss/articles/cbmicefvx3lxte95t1jmbjvnnulynjfzumxpb01on0ozz1lmngpuyu9zx3nhrnfpnwhvseewyjv5ekppqvhqd3pwb2ttukf2tfhmc0dix01mvnrvx24tyznfmhvvsnbuvdvfr2t0nxu0d2ctskfjwxc2tmm?oc=5",
-      "title_norm": "ピジョン---大幅続伸米ベビー用品企業の買収を発表執筆fisco-investing.com-fx|株式市場|ファイナンス",
-      "group_id": "bec40375f9",
-      "cluster_key": "ピジョン---大幅続伸米ベビー用品企業の買収を発表執筆fisco-investing.com-fx|株式市場|ファイナンス",
-      "first_seen": "2026-11-24",
-      "last_delivered": "2026-11-24",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmickfvx3lxtfbla1f3rtbmvm1rylpwy2pqajhyt19yc3lsvujuaeutsnk1dnvgqvlxyjjxtwhjcjrkmjlzstl0rdzoudnmqzi5ethjnfm2c0zlb2vpuuxpcfrsuhfxuuhywgtetfvld0lstwdlsjfqmhk5uq?oc=5",
-      "title_norm": "赤ちゃん本舗森永乳業東急ストアはなぜ手を組む顧客データの連携で見えた生活者の正体",
-      "group_id": "6e3496ef05",
-      "cluster_key": "赤ちゃん本舗森永乳業東急ストアはなぜ手を組む顧客データの連携で見えた生活者の正体",
-      "first_seen": "2026-11-24",
-      "last_delivered": "2026-11-24",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmibkfvx3lxte1uvm1nwmrza0hrsnnttdr1rulmevpmx1b6tjg3cknhdhznc09zvuj1mepztm5ormxsdlrozmkychdmclvvwnrqtw9zc1jknglnrm9jtepwmm1nzk1ny2hfc1l5zwl0vgfrdzhgyu93?oc=5",
-      "title_norm": "babybrezza1つのカップ内で離乳食づくりを完結できる自動離乳食メーカーbabybrezzaフードメーカー",
-      "group_id": "b36a6db438",
-      "cluster_key": "babybrezza1つのカップ内で離乳食づくりを完結できる自動離乳食メーカーbabybrezzaフードメーカー",
-      "first_seen": "2026-11-24",
-      "last_delivered": "2026-11-24",
-      "delivered_count": 1
-    },
-    {
       "url_norm": "https://news.google.com/rss/articles/cbmimwfbvv95cuxqa2nswwxcvlrmbgr0refivxpqoed4zgo3s011aw9sbhp0yuvaei1lelrvakvwwu9sbs00ytlraengzndjblbbodrawungn3y1ewhisdbsuwxfs0jtdfbhrwxlzu5naxrwrdhjvmzxmnjlymo2sddpovplndlvyznza0jlbhpxdvnsuf8xb1fjtxrjsee4ngjfq2lfuq?oc=5",
       "title_norm": "赤ちゃん本舗など3社会員id連携で購買データ分析を拡大",
       "group_id": "755d57657c",
@@ -1600,6 +1573,42 @@
       "cluster_key": "お得な福袋が登場10点入りの出産準備セットや人気キャラクターアイテムが勢揃い12月26日〜1月3日まで",
       "first_seen": "2026-12-24",
       "last_delivered": "2026-12-24",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmir0fvx3lxte11ytk1shjlzgreduxlvjrvu0tkmglxzdfwrzuxu0rrbhg0v3c1y2fjnktobunqzxhxb0xqdwvreeixcl90cehf?oc=5",
+      "title_norm": "megumipremiumムーミンデザインの紙おむつを発売",
+      "group_id": "7e21565fae",
+      "cluster_key": "megumipremiumムーミンデザインの紙おむつを発売",
+      "first_seen": "2026-12-25",
+      "last_delivered": "2026-12-25",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmirkfvx3lxte9nquvjvfnsn3pzswc2szdsvuvpyjjimxe0cjrtdetnmhdlruytc0r2nfa3agltde51zjfudkhusgfrmv9hq1e?oc=5",
+      "title_norm": "アカチャンホンポ福袋2027｜出産準備セットやキャラクターパジャマが勢揃い",
+      "group_id": "303488b9fc",
+      "cluster_key": "アカチャンホンポ福袋2027｜出産準備セットやキャラクターパジャマが勢揃い",
+      "first_seen": "2026-12-25",
+      "last_delivered": "2026-12-25",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmixkfvx3lxte1rahmyoeyxtwrzv1jzx3dhwxbjanvkz1lcn09fwhi2enqzck42uwnlsvdvbhlavc1megq0q3domlnozvvcrfldc0nqvwizutd0q3fxedzub2lwt3fpsmc?oc=5",
+      "title_norm": "大阪・梅田に日本最大の抱っこ紐専門店だっこ紐ラボ梅田が2026年12月1日オープン",
+      "group_id": "586e845277",
+      "cluster_key": "大阪・梅田に日本最大の抱っこ紐専門店だっこ紐ラボ梅田が2026年12月1日オープン",
+      "first_seen": "2026-12-25",
+      "last_delivered": "2026-12-25",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmixkfvx3lxte9vri1ecmhzsu96efnooxzjsdfzbkryvxzvug1pu3i3cfhfoe44wxrqqzjfx05wc042bgowwxrxwutkzi1iajbtz0o3bunlsv9ymthjqvbiz3vxtwtlmle?oc=5",
+      "title_norm": "12月26日から全国のアカチャンホンポにてdポイント山分けキャンペーン第二弾開催～年末年始のお買い物でdポイントもたまる～株式会社赤ちゃん本舗",
+      "group_id": "b64a30591c",
+      "cluster_key": "12月26日から全国のアカチャンホンポにてdポイント山分けキャンペーン第二弾開催～年末年始のお買い物でdポイントもたまる～株式会社赤ちゃん本舗",
+      "first_seen": "2026-12-25",
+      "last_delivered": "2026-12-25",
       "delivered_count": 1
     }
   ]
