@@ -1,114 +1,6 @@
 {
   "articles": [
     {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxtfbcs2l2vnjbdtblm3lcrghjcnqwuuzfztbqztvuwui4xzz1tnnhzhm2u3fjbulaeehobgu3zelfbmtidzzsukdrmy1heellwwlvy1pmrmh2clv1ltlwbuhbqwlpbi1rlw51r0e?oc=5",
-      "title_norm": "ヘラルボニーザ・ノース・フェイスと初のコラボレーション作家2名のアートを起用したベビー・キッズ向け全4型を12月10日に発売",
-      "group_id": "3f358ee44b",
-      "cluster_key": "ヘラルボニーザ・ノース・フェイスと初のコラボレーション作家2名のアートを起用したベビー・キッズ向け全4型を12月10日に発売",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmio0fvx3lxtfbxmgxszzj5u0tsbvh1zxjrvtd1ml9pu05eef9cdmpimzaxm1y0au1oa1c5zzvryzfptzfz?oc=5",
-      "title_norm": "アカチャンホンポレッドフライデー最終弾は11月27日から出産準備用品も",
-      "group_id": "bebbb45bc7",
-      "cluster_key": "アカチャンホンポレッドフライデー最終弾は11月27日から出産準備用品も",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte9wuzywqvzwn1npefe3swrbnhfrdxm0a2f4q0rlb1z2cdlzdfzdcm5imk5ib0juehbewdi5vldybdn5wmttvjzhz19clxexd2vbtktqvtu5su9lz1pubfg0thy4b1vltlvwofe?oc=5",
-      "title_norm": "ねんね期からあんよ期まで木のぬくもりに包まれる2wayはじめてのおもちゃベビージム＆ウォーカー11月27日発売",
-      "group_id": "4e7afaf6a4",
-      "cluster_key": "ねんね期からあんよ期まで木のぬくもりに包まれる2wayはじめてのおもちゃベビージム＆ウォーカー11月27日発売",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmir0fvx3lxtfbqsnhybultquzzvxznmgvqtgfos3lhd3d5u2m3vupiulo0b1jmzmeywtzyswxlbhroq2vwsmsyz2thtmfqvwe4?oc=5",
-      "title_norm": "チャイルドシート親の52.0％が買い替えか検討を経験",
-      "group_id": "7dd31fa88d",
-      "cluster_key": "チャイルドシート親の52.0％が買い替えか検討を経験",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmilgfbvv95cuxqwelnuu1lefrobdrhvfnpcjlkoefgzlfgt05qnjb3zu14x2m3ymnmb0tomgnudu44bv9ws1nkwwpjmlo2b1p5njrtdvfhqnpab050zxzdwmf0u2thyw52b1r3edfgtdd1zwd1r0xgb0w2nvzoem0wujjvy2fjcmi3qzi4d052bmn6t3lra3fsy1rzoulmmle?oc=5",
-      "title_norm": "韓国で一人っ子向けの高級ベビー用品の需要が拡大",
-      "group_id": "6f05b39e09",
-      "cluster_key": "韓国で一人っ子向けの高級ベビー用品の需要が拡大",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5jeehqtdgzvw1rrejhrvfwuxrzwfk3bzvodm9zm2l6v3hfa1vkm2vvsgdlnvzwwnjwwmrpztvzd0zemuzotkvzaxhyqjlvx2zimlott0rqums3ywtmvhbjsej0v0fzq3dbs1e?oc=5",
-      "title_norm": "アラウ.ベビー泡ストローマグ洗いが第19回ペアレンティングアワードモノ・サービス部門を受賞",
-      "group_id": "0c94aceec7",
-      "cluster_key": "アラウ.ベビー泡ストローマグ洗いが第19回ペアレンティングアワードモノ・サービス部門を受賞",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiy0fvx3lxte5zs2vkrdrqc1zibnb6ykvkoe5uwuhxzuhjskjrbgzay0lcmulfcvlnrkpkc0y3wgpjbjjtmzvfddzaam9idksxqzzgtwfqofvvzgp5y2zcdwi2tnn3zhzovjnxna?oc=5",
-      "title_norm": "赤ちゃんの反応は想像の斜め上タカラトミーベビーの開発者に見えている世界",
-      "group_id": "c34bc750f5",
-      "cluster_key": "赤ちゃんの反応は想像の斜め上タカラトミーベビーの開発者に見えている世界",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmihafbvv95cuxowfvstjbxc2mtszvfmenrmlc3rghot0lfzg9lali5nhjivzhhtvlytkjctxjrqkeyenfsyvhfyllkajdmos1yyxfyekl6emhvnurlt3ljme11off4ewttvw5hagltzy02ndvmsgs3a2zas3blrzvwumm0y1dlmgm3emfhnvpsayqbqvvfexfmtlhvbe4wv3njlus1rtbdazjxn0roae9jrwrvzwpsotryylc4yu1zck5cqk1ya0jbmnpxumfyrwjzzgo3tdktwgfxcnpjenpovtvezu95stbndthrehlrbvvur2hpbwctnjq1tehrn2tmwktws0c1cfjjngnxztbjn3phrzvt?oc=5",
-      "title_norm": "ベビー・マタニティブランドケラッタ吉本芸人なにわパパの会コラボ限定ヒョウ柄ベビースリングを発売",
-      "group_id": "dca74255e5",
-      "cluster_key": "ベビー・マタニティブランドケラッタ吉本芸人なにわパパの会コラボ限定ヒョウ柄ベビースリングを発売",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5kzf9ndgxkbes3qvi4ejl1ti1gsxfpekdeahpjykrwvjnhenhsahzfuwnhelbpbwmydu5lzgnodnfvdmplovvsbk1wnvv6cgrxnlzwoglauji3wldoskxou3dgrmv3m18wdfe?oc=5",
-      "title_norm": "赤ちゃんのおくるみを大人のリラックスタイムに米国の人気ブランドswaddeliniの全身を包む3dニットの大人のおくるみが日本初上陸",
-      "group_id": "bef506637c",
-      "cluster_key": "赤ちゃんのおくるみを大人のリラックスタイムに米国の人気ブランドswaddeliniの全身を包む3dニットの大人のおくるみが日本初上陸",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmixkfvx3lxte5ux2gyt1lvugfys3lhuhzvz2ndvm1roflanvlknvczamjrnm1tvxnkvjczltvsb3jsedbmufo3u1ffefh1enroaknyszf6anhlanbcu1vrm0j6uup3que?oc=5",
-      "title_norm": "サンリオキャラがチャイルドシートに座るガチャ11月発売",
-      "group_id": "c24cb76a50",
-      "cluster_key": "サンリオキャラがチャイルドシートに座るガチャ11月発売",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte1hztazbi1ra2lsbw5avkf2zxvyas1sy1rywlfkmnpjnfdbbi1mstfhmkfgdg54ahdjegpvsflqwmuytgrhslotsezpcjfvq3q4y2qtofjfadmxqugwntrjtmj4vhbzedrddgc?oc=5",
-      "title_norm": "果物の王様になる前を美容液に日本初＊ベビードリアン由来エキス配合refineserum",
-      "group_id": "6a4df70683",
-      "cluster_key": "果物の王様になる前を美容液に日本初＊ベビードリアン由来エキス配合refineserum",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5fsjrdvdrlr0vhzhhka1dnr3pqztjstlzzbwpdmvbzd3d4mk55ruuxsdd1bthhug5kazdrsnktcdntmxn6bfzaz3r2tjjmyvitrm1da1rqduvodnzpmmw0m3hoaeflmfhbowc?oc=5",
-      "title_norm": "ベビーグッズ値上げの今こそ買って後悔しないために2026babiewベストベビーグッズアワード全35部門発表",
-      "group_id": "8574ff8be5",
-      "cluster_key": "ベビーグッズ値上げの今こそ買って後悔しないために2026babiewベストベビーグッズアワード全35部門発表",
-      "first_seen": "2026-11-27",
-      "last_delivered": "2026-11-27",
-      "delivered_count": 1
-    },
-    {
       "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5lbgdksjb6se5snxyzd1z1a0zcstqwsxrusk9xa293m0g3uecywmmymmfeahz2mu1scepevwjnahvknzljt015q0tsnlh2rfl2vk95qvl1d1own3zwd3zxymljtenzzgtsvle?oc=5",
       "title_norm": "今年も登場ミッキー＆ミニーのひな祭りデザインが楽しめる無添加バスボールシリーズのひなぼーる～11月27日より全国のアカチャンホンポで数量限定販売～|株式会社赤ちゃん本舗のプレスリリース",
       "group_id": "aa2ab10aa8",
@@ -1582,6 +1474,42 @@
       "cluster_key": "スワラ・ベビープロダクツ2027年度第2四半期に力強い成長を記録-investing.com-fx|株式市場|ファイナンス",
       "first_seen": "2026-12-27",
       "last_delivered": "2026-12-27",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmirefvx3lxte1vbxqtdgg5clzxqv9ur3pgbldtbwt4ajvvm3dsc18zuedcvdyzb1bcu3hrowrzdfjjvmh2t3d5x2vleg9s?oc=5",
+      "title_norm": "ベビーギフトボックス全4種が本日発売来月産まれるのでタイムリー歓喜も品切れ報告",
+      "group_id": "c8ceddedc7",
+      "cluster_key": "ベビーギフトボックス全4種が本日発売来月産まれるのでタイムリー歓喜も品切れ報告",
+      "first_seen": "2026-12-28",
+      "last_delivered": "2026-12-28",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiy0fvx3lxte1qzejduhdqmvpun3lksfviz3loetqzse9qmle3zvrhywzkchnkzulutjlrzfl6ttbpltmwujbpd3bnn1loz283u3cyuxzur0nsvghoogpfddi1mkcwvdgxz214zw?oc=5",
+      "title_norm": "助産師にベビー用品をすすめられたママは7人中6人が購入一方ですすめられたことがないママが56%",
+      "group_id": "c8e9768166",
+      "cluster_key": "助産師にベビー用品をすすめられたママは7人中6人が購入一方ですすめられたことがないママが56%",
+      "first_seen": "2026-12-28",
+      "last_delivered": "2026-12-28",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiwkfvx3lxte5iwde1ofdoc282si1hng9wrwn0unbpy3o1zer3wkdunmjdymc0ouzstjhbu2jpm2jvbvpesunszevaaustvmpprtv5evltq3f1yxv3sgnqverpqq?oc=5",
+      "title_norm": "子育て満足度ランキング群馬・太田市が地方都市で2位赤ちゃん本舗が発表",
+      "group_id": "c14d3f5d93",
+      "cluster_key": "子育て満足度ランキング群馬・太田市が地方都市で2位赤ちゃん本舗が発表",
+      "first_seen": "2026-12-28",
+      "last_delivered": "2026-12-28",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmivefvx3lxte5ex2pgbxk4mk9xcujjumf1ney2vllstlvasc1nr2lgtnvhblvfx2o5r09gohbynjl2y0e0ddjzzkdnsw9muc0xrmngbkhrnhhfww5tnq?oc=5",
+      "title_norm": "1歳の服は4歳では着られないチャイルドシートは成長に合わせて見直したい今の体格と使い方",
+      "group_id": "61efd3b494",
+      "cluster_key": "1歳の服は4歳では着られないチャイルドシートは成長に合わせて見直したい今の体格と使い方",
+      "first_seen": "2026-12-28",
+      "last_delivered": "2026-12-28",
       "delivered_count": 1
     }
   ]
