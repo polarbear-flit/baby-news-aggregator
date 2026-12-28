@@ -1511,6 +1511,15 @@
       "first_seen": "2026-12-28",
       "last_delivered": "2026-12-28",
       "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiigfbvv95cuxon1bbalz5zfh5tjdfqmjuoxu0uhhkrzvvvlnyceg1nflqnfa2rnowbfbma0dkejr2nlv3shjrujlfc2x4egpjsxg2mdzurdvevjlhqvq1azbwwujkag9ru0jyb1psm1vsqwtnrmlzwxzxrlnoylvgwwpxovlszknvqmpfutnznmv0mmc?oc=5",
+      "title_norm": "チャイルドシート基準見直しへ６歳以上新たに身長考慮を検討",
+      "group_id": "19aae65dc1",
+      "cluster_key": "チャイルドシート基準見直しへ６歳以上新たに身長考慮を検討",
+      "first_seen": "2026-12-29",
+      "last_delivered": "2026-12-29",
+      "delivered_count": 1
     }
   ]
 }
