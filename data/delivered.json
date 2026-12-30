@@ -1,69 +1,6 @@
 {
   "articles": [
     {
-      "url_norm": "https://news.google.com/rss/articles/cbmixkfvx3lxte05dwl5t2jhdmfrykvdxzrocfh6v253skxryxfvdvnevuj4bzhdx1rxbxd5akjfsfnmx1dbd25nb3zfttn4affkcedwm0dpdkhpedbqd1y0rvvbr1prt3c?oc=5",
-      "title_norm": "赤ちゃん本舗news｜2027年｢ひな人形｣11/27販売開始･早期購入特典も実施",
-      "group_id": "82d5434522",
-      "cluster_key": "赤ちゃん本舗news｜2027年｢ひな人形｣11/27販売開始･早期購入特典も実施",
-      "first_seen": "2026-11-30",
-      "last_delivered": "2026-11-30",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiw0fvx3lxte1wr3lxevdievrtvy1fvtqymw5nqnjornvdofjpyxrhogvpekf3nvf5werhdvnjmlbuou5ovgnmdue5rerhq3vmy3dzoevsrzuwsuh2mkjlzlj2emc?oc=5",
-      "title_norm": "アカチャンホンポおすすめ冬の育児に役立つケアアイテムをご紹介11月27日より育児アイテムフェアを開催",
-      "group_id": "3cc0fc2b66",
-      "cluster_key": "アカチャンホンポおすすめ冬の育児に役立つケアアイテムをご紹介11月27日より育児アイテムフェアを開催",
-      "first_seen": "2026-11-30",
-      "last_delivered": "2026-11-30",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmix0fvx3lxtfbjnkjqqwpswlddyzzjqlljbevux1u4rlmxvhlxanjjzueydvdaznrprekyqvfnof91c19kqlnonzfzlxfhdm5jekv4c0rxrnpezuxuww8tuwriofytogxn?oc=5",
-      "title_norm": "チャイルドシート6歳以上も義務化へ議論開始何が変わるのか",
-      "group_id": "7a31306298",
-      "cluster_key": "チャイルドシート6歳以上も義務化へ議論開始何が変わるのか",
-      "first_seen": "2026-11-30",
-      "last_delivered": "2026-11-30",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiz0fvx3lxte5xsm91nmtfcno5vuyys2xty3fibulkry1ad0fxv1lazfdsvdhgbtzudnpmbvfxnw5wdm94yu1zbvzsmhvzelrkrnbkedvcvldvcko3mfg2x0jqetlwem5zegflugjwvws?oc=5",
-      "title_norm": "日本の温水洗浄便座から着想流せるおしりふきで初の上場目指す中国企業―中国メディア",
-      "group_id": "882bbb77a3",
-      "cluster_key": "日本の温水洗浄便座から着想流せるおしりふきで初の上場目指す中国企業―中国メディア",
-      "first_seen": "2026-11-30",
-      "last_delivered": "2026-11-30",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmibkfvx3lxte5nxy03amu2q1bfogfnzlpiwxrfm3q0sfznbmf4uwjqwk5jvfhtt2hvzgxrwk9ob1zmu1diewpquxptru5fdeixqzvwb3fkqk5hmm1leu1vvktly3dzety0mtzswdjorjnqu0rocgvb?oc=5",
-      "title_norm": "ちょうどいい大きさです3coinsの折りたためるボトルスタンドが330円で便利哺乳瓶もペットボトルも逆さにして乾かせる",
-      "group_id": "b880cd9828",
-      "cluster_key": "ちょうどいい大きさです3coinsの折りたためるボトルスタンドが330円で便利哺乳瓶もペットボトルも逆さにして乾かせる",
-      "first_seen": "2026-11-30",
-      "last_delivered": "2026-11-30",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmixkfvx3lxte9vum9svffrewjeudrhs3rxoti5mwfztlztu3ewavdszu5touw4mnvjbk1xwwjunem0y3lurnr2a1zsmhfyzdnfq2vfwgxwu3dvbgd4tvlwrjlvcl9sb0e?oc=5",
-      "title_norm": "累計参加1,500組を突破アカチャンホンポと企業が共創するプレママ・プレパパスクール体験から夫婦やパートナーの対話を生み出す場へ株式会社赤ちゃん本舗",
-      "group_id": "207be8fadb",
-      "cluster_key": "累計参加1,500組を突破アカチャンホンポと企業が共創するプレママ・プレパパスクール体験から夫婦やパートナーの対話を生み出す場へ株式会社赤ちゃん本舗",
-      "first_seen": "2026-11-30",
-      "last_delivered": "2026-11-30",
-      "delivered_count": 1
-    },
-    {
-      "url_norm": "https://news.google.com/rss/articles/cbmiw0fvx3lxtfbwm2ytbhzrbxfry29ta3drn2roa3jwnvvjmm54vhpuewjev05pafprr2fvsgxxutvvqvjidnuws0mwemfxz3ljv1lueuhhnc1kzui4tjrxnudsums?oc=5",
-      "title_norm": "おしりふきも紙おむつもまとめ買いがお買得12月紙おむつセールを11月27日より開催",
-      "group_id": "c32e64b033",
-      "cluster_key": "おしりふきも紙おむつもまとめ買いがお買得12月紙おむつセールを11月27日より開催",
-      "first_seen": "2026-11-30",
-      "last_delivered": "2026-11-30",
-      "delivered_count": 1
-    },
-    {
       "url_norm": "https://news.google.com/rss/articles/cbmiakfvx3lxte5nqnb0tfflz1fvclnhofv2tgy5axrwys13x2vdtvjmbesxr1pvnhlmx3dgu0h4y092rwvyuxvmyxu0tmrvtxg5bdlcotflcextaxlhcdvstjfpvm5wrzh0ehpqsi1cow9vd1e?oc=5",
       "title_norm": "実際に使用したママ・パパの本音の口コミで選ばれる2026babiewベストベビーグッズアワード葉酸サプリ部門で毎日葉酸＋鉄これ1粒が第1位を獲得",
       "group_id": "1ed1ef5fc2",
@@ -1447,6 +1384,15 @@
       "cluster_key": "チャイルドシート基準見直しへ６歳以上新たに身長考慮を検討",
       "first_seen": "2026-12-29",
       "last_delivered": "2026-12-29",
+      "delivered_count": 1
+    },
+    {
+      "url_norm": "https://news.google.com/rss/articles/cbmiz0fvx3lxtfb1ltfst3hoyupztwqxafrwqkm5t2jwztfrcxd0cgdoohz6sjuwr2lmcnj3otdfwghgsdjnsetva2cwmflisfc0wnk2yuh2ve1vt3i2mfrfodh5evdkatjprmr3yzbzlwpsawxbvv95cuxnsfhyvnrqzedpb0nptedvuflst3byovctsfr4z3qxcdnnwwyxmm5ntgmzz0xvbv9szuxruepirfvax3j1wvduyi1ummphahu4x3nhcvu1u2j6r0hrukznnfm1t0p2ovbsv01xuda?oc=5",
+      "title_norm": "運転席から子どもの顔が見えないあやせないといった悩みに日産自動車と赤ちゃん本舗の協業開発子守り支援ロボットとは",
+      "group_id": "5a1966dbaa",
+      "cluster_key": "運転席から子どもの顔が見えないあやせないといった悩みに日産自動車と赤ちゃん本舗の協業開発子守り支援ロボットとは",
+      "first_seen": "2026-12-31",
+      "last_delivered": "2026-12-31",
       "delivered_count": 1
     }
   ]
